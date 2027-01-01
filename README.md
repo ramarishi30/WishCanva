@@ -1,0 +1,2 @@
+# WishCanva
+Daily quotes
